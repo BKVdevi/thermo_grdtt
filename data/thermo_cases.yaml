@@ -1,0 +1,16 @@
+default_case:
+  fuel: HDPE
+  oxidizer: GOX
+  alpha: 0.55
+  pc_pa: 3.0e6
+  pe_pa: 101330.0
+  eps: null
+
+alpha_sweep:
+  fuel: HDPE
+  oxidizer: GOX
+  pc_pa: 3.0e6
+  pe_pa: 101330.0
+  alpha_min: 0.35
+  alpha_max: 1.20
+  n_points: 18

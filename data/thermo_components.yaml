@@ -1,0 +1,124 @@
+# ThermoProvider component database for GOX + polymer fuels.
+# Units:
+#   rho: kg/m^3
+#   delta_hf: J/mol of repeating formula unit unless noted
+#   cea h,cal values are approximate and intended for preliminary screening only.
+
+oxidizers:
+  GOX:
+    name_ru: "Газообразный кислород"
+    formula: "O2"
+    molar_mass_g_mol: 31.998
+    rho_ref_kg_m3_at_50atm: 64.6
+    propep_name: "OXYGEN (GAS)"
+    termoras_name: "O2"
+    cea_card: |
+      oxid GOX O 2.0
+      wt%=100.0 h,cal=0.0 t(k)=298.15
+
+fuels:
+  HDPE:
+    name_ru: "Полиэтилен низкого давления / высокой плотности"
+    formula: "C2H4"
+    rho: 950
+    propep_name: "POLYETHYLENE"
+    termoras_name: "PE"
+    cea_card: |
+      fuel HDPE C 2.0 H 4.0
+      wt%=100.0 h,cal=-12500.0 t(k)=298.15 rho=0.95
+    notes: "Базовый выбор проекта ПЕКЛО. Рабочая точка alpha=0.55."
+
+  PP:
+    name_ru: "Полипропилен"
+    formula: "C3H6"
+    rho: 910
+    propep_name: "POLYPROPYLENE"
+    termoras_name: "PP"
+    cea_card: |
+      fuel PP C 3.0 H 6.0
+      wt%=100.0 h,cal=-12300.0 t(k)=298.15 rho=0.91
+
+  PMMA:
+    name_ru: "Полиметилметакрилат / оргстекло"
+    formula: "C5H8O2"
+    rho: 1180
+    propep_name: "PMMA"
+    termoras_name: "PMMA"
+    cea_card: |
+      fuel PMMA C 5.0 H 8.0 O 2.0
+      wt%=100.0 h,cal=-105410.0 t(k)=298.15 rho=1.18
+
+  ABS:
+    name_ru: "ABS-пластик"
+    formula: "C3.85H4.85N0.43"
+    rho: 1040
+    propep_name: "ABS"
+    termoras_name: "ABS"
+    cea_card: |
+      fuel ABS C 3.85 H 4.85 N 0.43
+      wt%=100.0 h,cal=-7170.0 t(k)=298.15 rho=1.04
+
+  PU:
+    name_ru: "Полиуретан"
+    formula: "C15H22N2O4"
+    rho: 1100
+    propep_name: "POLYURETHANE"
+    termoras_name: "PU"
+    cea_card: |
+      fuel PU C 15.0 H 22.0 N 2.0 O 4.0
+      wt%=100.0 h,cal=-185000.0 t(k)=298.15 rho=1.10
+
+  PVC:
+    name_ru: "Поливинилхлорид"
+    formula: "C2H3Cl"
+    rho: 1380
+    propep_name: "PVC"
+    termoras_name: "PVC"
+    cea_card: |
+      fuel PVC C 2.0 H 3.0 Cl 1.0
+      wt%=100.0 h,cal=-22600.0 t(k)=298.15 rho=1.38
+
+  CELLULOSE:
+    name_ru: "Целлюлоза / древесина"
+    formula: "C6H10O5"
+    rho: 700
+    propep_name: "CELLULOSE"
+    termoras_name: "CELLULOSE"
+    cea_card: |
+      fuel CELLULOSE C 6.0 H 10.0 O 5.0
+      wt%=100.0 h,cal=-234000.0 t(k)=298.15 rho=0.70
+
+  RUBBER:
+    name_ru: "Синтетический каучук / резина"
+    formula: "C5H8"
+    rho: 920
+    propep_name: "RUBBER"
+    termoras_name: "RUBBER"
+    cea_card: |
+      fuel RUBBER C 5.0 H 8.0
+      wt%=100.0 h,cal=0.0 t(k)=298.15 rho=0.92
+
+  PARAFFIN:
+    name_ru: "Парафин / пчелиный воск, приближенно"
+    formula: "C46H92O2"
+    rho: 920
+    propep_name: "PARAFFIN"
+    termoras_name: "PARAFFIN"
+    cea_card: |
+      fuel PARAFFIN C 46.0 H 92.0 O 2.0
+      wt%=100.0 h,cal=-245000.0 t(k)=298.15 rho=0.92
+
+reference_points:
+  HDPE_GOX_ALPHA_055_PC30:
+    description: "Контрольная точка из расчета ПЕКЛО: GOX + HDPE, alpha=0.55, Pc=30 atm"
+    fuel: HDPE
+    oxidizer: GOX
+    alpha: 0.55
+    pc_pa: 3.0e6
+    pe_pa: 101330.0
+    T_c_K: 3530
+    molar_mass_kg_mol: 0.0202
+    gamma: 1.215
+    Isp_s: 267.9
+    We_m_s: 2628
+    cstar_m_s: null

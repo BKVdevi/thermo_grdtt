@@ -1,0 +1,14 @@
+# Core notebook stack
+notebook>=7.0
+ipykernel>=6.0
+
+# Data/science utilities
+numpy>=1.24
+pandas>=2.0
+pyyaml>=6.0
+matplotlib>=3.7
+requests>=2.31
+
+# Optional, install manually if you want a NASA CEA cross-check:
+# rocketcea>=1.2.1
+# pypropep is intentionally NOT pinned here: the public package is old and may be Python-2-only.
